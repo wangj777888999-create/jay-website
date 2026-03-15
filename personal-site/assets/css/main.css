@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#__nuxt {
+  height: 100%;
+}
+
+body {
+  @apply bg-background text-text-primary antialiased;
+}
+
+.page-container {
+  @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.card-surface {
+  @apply rounded-card bg-surface shadow-card border border-border;
+}
+
+.link-underline {
+  @apply underline underline-offset-4 decoration-slate-300 hover:decoration-primary transition;
+}
+
